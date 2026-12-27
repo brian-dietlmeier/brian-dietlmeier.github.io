@@ -1,0 +1,34 @@
+:root{--paper:#fbfbf8;--ink:#14213d;--felt:#9e1b32;--line:#d9d9d2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:6rem}
+body{background:var(--paper);color:var(--ink);font:1.05rem/1.7 Karla,sans-serif}
+h1,h2,.name{font-family:"Cormorant Garamond",serif;line-height:1.1}
+a{color:var(--felt)}
+header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;padding:.8rem 5vw;background:var(--paper);border-bottom:5px solid var(--felt)}
+.name{font-size:1.8rem;color:var(--ink);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:1.2rem}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover{color:var(--felt)}
+.hero{position:relative;height:75vh;min-height:360px;background:var(--ink);overflow:hidden;display:flex;align-items:flex-end}
+.slides div{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.5s}
+.slides div.on{opacity:1}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(10,16,32,.8))}
+.hero-text{position:relative;z-index:1;color:#fff;padding:0 5vw 2.5rem}
+h1{font-size:clamp(4rem,16vw,9rem)}
+section{max-width:46rem;margin:0 auto;padding:4rem 1.5rem;border-bottom:1px solid var(--line)}
+h2{font-size:2.6rem;margin-bottom:1.2rem}
+button{font:700 1rem Karla,sans-serif;background:var(--ink);color:#fff;border:0;padding:.6rem 1.2rem;cursor:pointer;margin-top:1rem}
+.list{list-style:none}
+.list li{display:flex;gap:1rem;padding:1rem 0;border-top:1px solid var(--line)}
+.list svg{flex:none;width:26px;height:26px;margin-top:.2rem;color:var(--felt)}
+.videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+.frame{aspect-ratio:16/9;width:100%;border:0;background:var(--ink);color:#fff;display:grid;place-items:center}
+form{margin-top:1.5rem}
+form div{display:flex;gap:.5rem}
+input{flex:1;min-width:0;font:inherit;padding:.6rem;border:1px solid var(--ink)}
+form button{margin:0}
+.social{display:flex;gap:1rem;margin-top:1.5rem}
+.social svg{width:32px;height:32px}
+footer{text-align:center;padding:2rem}
+:focus-visible{outline:3px solid var(--felt);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.slides div{transition:none}}

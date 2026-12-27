@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brian | Pianist</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="#top" class="name">Brian</a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#performances">Performances</a>
+    <a href="#music">Music</a>
+    <a href="#scores">Scores</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="top">
+  <div class="slides" id="slides"></div>
+  <div class="hero-text">
+    <h1>Brian</h1>
+    <p>Pianist and composer</p>
+  </div>
+</div>
+
+<main>
+  <section id="about">
+    <h2>About</h2>
+    <p>Brian is a pianist blah blah blah.</p>
+    <p id="more" hidden>Your longer biography goes here: training, teachers, repertoire and what you're working on now.</p>
+    <button id="moreBtn" aria-expanded="false" aria-controls="more">Read more</button>
+  </section>
+
+  <section id="performances">
+    <h2>Recent performances</h2>
+    <ul class="list" id="perfList"></ul>
+  </section>
+
+  <section id="music">
+    <h2>Music</h2>
+    <div class="videos" id="videoList"></div>
+  </section>
+
+  <section id="scores">
+    <h2>Scores</h2>
+    <ul class="list" id="scoreList"></ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/YOUR_USERNAME" method="post" target="_blank">
+      <label for="email">Join my mailing list</label>
+      <div><input type="email" id="email" name="email" placeholder="Your email" required><button type="submit">Join</button></div>
+    </form>
+    <p class="social">
+      <a href="https://instagram.com/YOUR_HANDLE" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5"/></svg></a>
+      <a href="https://youtube.com/@YOUR_CHANNEL" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg></a>
+    </p>
+  </section>
+</main>
+<footer>© <span id="year"></span> Brian</footer>
+<script src="script.js"></script>
+</body>
+</html>
