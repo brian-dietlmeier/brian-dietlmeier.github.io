@@ -1,15 +1,21 @@
 // ===== EDIT YOUR CONTENT HERE =====
-const photos = ["images/photo1.jpg", "images/photo2.jpg", "images/photo3.jpg"];
+const photos = [
+    "images/banner_piano_keys.jpg",
+    "images/photo2.jpg",
+    "images/photo3.jpg"
+];
 
 const performances = [
-  { title: "Solo recital", date: "March 2026", place: "Venue name, City", link: "" },
-  { title: "Chamber concert", date: "January 2026", place: "Venue name, City", link: "" }
+  { title: "Solo Recital", date: "20 March 2026", place: "The Studio, National Concert Hall, Dublin", link: "" },
+  { title: "Music in Calary - Joint Recital", date: "1 July 2026", place: "St. Iberius' Church, Wicklow Town", link: "" },
+  { title: "Music for Wexford", date: "10 June 2026", place: "Calary Church, Co. Wicklow", link: "" }
 ];
 
 // id is the part after "v=" in a YouTube link
 const videos = [
-  { title: "Performance title", id: "" },
-  { title: "My composition", id: "" }
+  { title: "String Quartet (2024) - Scherzo", id: "DdijLkbTRKg" }
+  { title: "Scherzo for Piano 4 Hands", id: "VQFxY2_dYYo" },
+  { title: "3 Movements for Oboe & Clarinet", id: "oVycdChpSNI" },
 ];
 
 // link: Google Drive, IMSLP, or a shop page
